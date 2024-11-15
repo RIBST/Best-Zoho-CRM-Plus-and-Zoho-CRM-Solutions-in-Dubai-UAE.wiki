@@ -6,7 +6,6 @@ For Increase lead generation, manage deals efficiently, automate tasks, and gain
 
 Get in touch with RIBS Technologies to learn more about how our expert [Zoho CRM services](https://www.ribstechnologies.com/zoho-crm-dubai-uae.php) can transform your business. Whether you are looking to implement a new CRM system, integrate it with your existing tools, or need ongoing support, our team is here to help.
 
-![](https://www.ribstechnologies.com/img/zoho/images/zoho-crm-plus-dubai-uae.webp)
 
 For More information:
 
